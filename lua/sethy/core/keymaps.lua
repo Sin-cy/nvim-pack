@@ -2,8 +2,8 @@ local opts = { noremap = true, silent = true }
 
 vim.g.mapleader = " "
 
--- restart
-vim.keymap.set("n", "<leader>re", "<cmd>restart<cr>", { desc = "Restart Neovim (:restart)", })
+vim.keymap.set("n", "<leader>rE", "<cmd>restart!<cr>", { desc = "Restart", })
+vim.keymap.set("n", "<leader>re", "<cmd>restart<cr>", { desc = "Restore session", })
 
 vim.keymap.set("n", "<leader><leader>", function() vim.cmd("so") end)
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv", { desc = "moves lines down in visual selection" })
