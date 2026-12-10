@@ -73,3 +73,19 @@ vim.keymap.set("n", "<leader>fp", function()
   vim.fn.setreg("+", filePath) -- Copy the file path to the clipboard register
   print("File path copied to clipboard: " .. filePath)
 end, { desc = "Copy file path to clipboard" })
+
+-- M to toggle multicursor (replaces Q)
+vim.keymap.set({ "n", "x" }, "M", "Q", { desc = "Toggle multicursor" })
+
+vim.keymap.set("n", "m=", "q=", { desc = "multicursor toggle follow-mode" })
+vim.keymap.set("n", "gM", "gQ", { desc = "multicursor restore last cursors" })
+
+-- multicursor clear
+vim.keymap.set("n", "m<Space>", function()
+    vim.api.nvim_buf_clear_namespace( 0,
+        vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1
+    )
+end, { desc = "clear multicursors" })
+
+-- multicursor matching/search match
+vim.keymap.set("n", "<leader>mc", "zqn", { desc = "multicursor on all last search matches" })
