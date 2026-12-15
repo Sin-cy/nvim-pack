@@ -8,8 +8,10 @@ require("sethy.plugins.pack-hooks")
 vim.pack.add({
     -- Core
     { src = "https://github.com/nvim-lua/plenary.nvim" }, --enabled (used by telescope & git_worktree.nvim)
-    { src = "https://github.com/christoomey/vim-tmux-navigator" }, --enabled
+    -- { src = "https://github.com/christoomey/vim-tmux-navigator" }, --enabled
     { src = "https://github.com/folke/lazydev.nvim" }, --enabled
+    -- { src = "https://github.com/gorjusborg/rex-navigator.nvim" },
+    { src = "https://github.com/baggiponte/rex-navigator.nvim" },
 
     -- Plugins
     { src = "https://github.com/dmtrKovalenko/fff.nvim" }, --enabled
