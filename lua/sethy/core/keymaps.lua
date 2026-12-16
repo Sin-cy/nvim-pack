@@ -87,5 +87,14 @@ vim.keymap.set("n", "m<Space>", function()
     )
 end, { desc = "clear multicursors" })
 
--- multicursor matching/search match
+-- multicursor latest search match
 vim.keymap.set("n", "<leader>mc", "zqn", { desc = "multicursor on all last search matches" })
+-- multicursor word match
+vim.keymap.set("n", "<leader>mw", "zq*", { desc = "Multicursor on word matches" })
+
+-- number the cursors 1, 2, 3…
+vim.keymap.set("n", "gm", "g<C-a>", { desc = "Number multicursors" })
+
+-- jump between cursors
+vim.keymap.set("n", "]m", "]C", { desc = "Next multicursor" })
+vim.keymap.set("n", "[m", "[C", { desc = "Previous multicursor" })
