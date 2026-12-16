@@ -51,4 +51,4 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 		vim.hl.hl_op()
 	end,
 })
-
+vim.filetype.add({ extension = { mdx = "markdown" } })

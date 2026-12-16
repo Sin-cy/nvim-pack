@@ -22,7 +22,7 @@ local color_fg = "#1F2335"
 require("render-markdown").setup({
     restart_highlighter = true,
     heading = {
-        sign = true,
+        sign = false,
         icons = { "󰎤 ", "󰎧 ", "󰎪 ", "󰎭 ", "󰎱 ", "󰎳 " },
         width = "block",
         right_pad = 1,
